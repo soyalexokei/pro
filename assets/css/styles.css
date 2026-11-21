@@ -312,15 +312,13 @@ footer {
 }
 /***************/
 
-.profile-layout,
-.project-grid {
+.profile-layout {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 
 .profile-card,
-.project-card,
 .timeline-item,
 .quote-box {
   border: 1px solid var(--line);
@@ -329,8 +327,7 @@ footer {
   box-shadow: 0 18px 54px rgba(16, 32, 39, 0.08);
 }
 
-.profile-card,
-.project-card {
+.profile-card {
   padding: 26px;
 }
 
@@ -341,18 +338,15 @@ footer {
   color: var(--blue);
 }
 
-.profile-card:nth-child(2) svg,
-.project-card:nth-child(2) svg {
+.profile-card:nth-child(2) svg {
   color: var(--teal);
 }
 
-.profile-card:nth-child(3) svg,
-.project-card:nth-child(3) svg {
+.profile-card:nth-child(3) svg {
   color: var(--coral);
 }
 
 .profile-card p,
-.project-card p,
 .timeline-item p,
 .contact-inner p {
   margin: 0;
@@ -456,31 +450,6 @@ footer {
 
 #certification-monitor-otl {
   background-image: url("../certificaciones/MonitorOTL/logo.png");
-}
-
-.work-band {
-  width: 100%;
-  max-width: none;
-  padding-inline: max(24px, calc((100vw - 1180px) / 2));
-  background: #e8f5f3;
-}
-
-.project-grid {
-  grid-template-columns: repeat(4, 1fr);
-}
-
-.project-card span {
-  margin-top: 22px;
-  margin-bottom: 15px;
-  color: var(--ink);
-}
-
-.project-card h3 {
-  text-align: center;
-}
-
-.project-card img {
-  width: 220px;
 }
 
 .skills-grid {
@@ -642,18 +611,13 @@ footer {
 
   .hero-grid,
   .split,
-  .profile-layout,
-  .project-grid {
+  .profile-layout {
     grid-template-columns: 1fr;
   }
 
   .hero {
     min-height: auto;
     padding-top: 116px;
-  }
-
-  .project-grid {
-    gap: 14px;
   }
 }
 /*******************************/

@@ -14,13 +14,36 @@ let pendingImageH1 = null;
 /* DATOS DEL HOLDING */
 /****************************************************/
 const holdingH1 = {
-  nombre: "Holding de The Club Coworking",
+  nombre: "Experiencia en The Club Coworking",
   medios: [
     {
       type: "text",
       content:`
-        <p><b>Descripción:</b> Espacios de trabajo flexibles, con oficinas, despachos y salas de reuniones, para profesionales, autónomos y empresas</p><br>
-        <p><b>Ubicación:</b> <a href="https://maps.app.goo.gl/GCkMH4kBiGiShaJr7" target="_blank">The Club Coworking, Comunidad de Madrid 41, C.C. BURGOCENTRO I, Locales 98 y 110, 28231 Las Rozas de Madrid, Madrid, España</a></p>
+        <h3>Técnico de The Club Coworking</h3>
+        <p><b>Tipo de contrato:</b> Contrato por hora</p>
+        <p><b>Modo de trabajo:</b> Presencial</p>
+        <p><b>Idioma:</b> Español</p>
+        <p><b>Tipo de empresa:</b> Familiar</p>
+      `
+    },
+    {
+      type: "text",
+      content:`
+        <p><b>Funciones:</b></p>
+        <p> - Mantenimiento e instalación de Sistemas CCTV</p>
+        <p> - Mantenimiento y configuración del Sistema de Red</p>
+        <p> - Mantenimiento, instalación, configuración y puesta en marcha de equipos AV</p>
+        <p> - Ayuda y soporte al CEO & Founder de The Club Coworking</p>
+        <p> - Formaciones a técnicos y recepcionistas</p>
+      `
+    },
+    {
+      type: "text",
+      content:`
+        <h3>Datos de la empresa</h3>
+        <p><b>Teléfono:</b> +34 625 50 19 42</p>
+        <p><b>Correo electrónico:</b> info@theclubcoworking.es</p>
+        <p><b>Ubicación presencial:</b> <a href="https://maps.app.goo.gl/GCkMH4kBiGiShaJr7" target="_blank">The Club Coworking, Comunidad de Madrid 41, C.C. BURGOCENTRO I, Locales 98 y 110, 28231 Las Rozas de Madrid, Madrid, España</a></p>
       `
     }
   ]
