@@ -9,31 +9,34 @@ const nextQuote = document.querySelector("[data-quote-next]");
 const quoteImage = document.querySelector("[data-quote-image]");
 
 const quotes = [
-  //-- 1º Testimonio
-  /* {
-    text: '""',
+  {
+    text: '"Alejandro es un ingeniero técnico de sistemas IT que ha demostrado ser una persona comprometida, responsable y con una gran capacidad para \
+    trabajar tanto de forma independiente como en equipo. Sus principales responsabilidades eran desarrollar y gestionar arquitecturas Mainframe y entornos z/OS, \
+    manejar JCLs, COBOLs, Copybooks y la tecnología de Git, GitHub Actions, GitLab CI/CD, DB2, CICS y MicroFocus. Además de z/OSMF y Zowe junto a REXX. Su paso por \
+    nuestra organización dejó una huella positiva, no solo por sus habilidades técnicas, sino también por sus cualidades humanas, su profesionalidad, \
+    su actitud positiva y su disposición a colaborar en todo momento. Estamos seguros de que será un valioso aporte para cualquier organización en la que decida continuar \
+    su carrera profesional. No tenemos duda de que desempeñará sus futuras funciones con el mismo nivel de excelencia que demostró con nosotros."',
     author: {
-      text: "Lola Salcedo",
-      href: "https://www.linkedin.com/in/lolasalcedo/",
+      text: "Adrián Romero Quiñones",
+      href: "https://www.linkedin.com/in/adri%C3%A1n-romero-qui%C3%B1ones-207367b5/",
       target: "_blank"
     },
     company: {
-      text: "Directora de estrategia e innovación en PSS TI",
+      text: "Responsable de RR.HH en PSS TI",
       href: "https://www.pss-ti.com/",
       target: "_blank"
     },
     email: {
       text: "Contacto",
-      href: "mailto:lola.salcedo@pss-ti.com",
+      href: "mailto:adrian.romero@pss-ti.com",
       target: "_blank"
     },
     image: {
-      src: "assets/testimonios/person11.png",
-      alt: "Lola Salcedo",
+      src: "assets/testimonios/person14.png",
+      alt: "Adrián Romero Quiñones",
       width: 180
     }
-  }, */
-  //-- 2º Testimonio
+  },
   {
     text: '"Alejandro demostró durante el curso de IA generativa en la EOI un gran compromiso y curiosidad por aprender. \
     Destacó por su participación activa, su capacidad de análisis y su cercanía a la hora de compartir ideas con el grupo. \
@@ -59,7 +62,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 3º Testimonio
   {
     text: '"He tenido la oportunidad de trabajar con Alejandro en un nuevo proyecto. Muy buena actitud y ganas de trabajar, aprender y crecer laboralmente.\
     Buena relación con sus compañeros y dispuesto siempre a colaborar."',
@@ -84,7 +86,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 4º Testimonio
   {
     text: '"Álex es una persona asertiva porque sabe convencer de un buen plan para hacer. Es positivo porque pese a las adversidades,\
     siempre tiene la cabeza alta. Además, es un luchador, hasta que no lo consigue, no se rinde."',
@@ -109,7 +110,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 5º Testimonio
   {
     text: '"Alejandro es una persona constante, trabajadora y enfocado en sus objetivos. Además, es positivo porque\
     busca las ventajas de las cosas, por encima de las contras. Y es buena persona, porque siempre se da a los demás\
@@ -135,7 +135,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 6º Testimonio
   {
     text: '"Álex es una persona extrovertida y proactiva que suele tomar la iniciativa en planes con amigos o proyectos grupales. Además, es\
     ambicioso y perseverante porque busca mejorar y alcanzar nuevas metas. Aunque también, es divertido con su entorno cercano y creativo,\
@@ -161,7 +160,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 7º Testimonio
   {
     text: '"Me tocó ser la supervisora de las Prácticas Curriculares de Alejandro y, puedo decir con certeza,\
     que es un excelente profesional, incluso un diez como persona. Siempre está dispuesto a todo,\
@@ -187,7 +185,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 8º Testimonio
   {
     text: '"Cuando Alejandro realizó su Trabajo de Fin de Grado, fui su tutor.\
     De esa época recuerdo su entusiasmo sin límites, y su gran capacidad de\
@@ -215,7 +212,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 9º Testimonio
   {
     text: '"Álex siempre está dispuesto a ayudarte. Le encanta el cacharreo de los Hardware, incluso del software y la programación.\
     Le gusta ir más allá de la oferta en sí. Dejando el trabajo a un lado, es una persona que sabe divertirse y disfruta como se debe\
@@ -241,7 +237,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 10º Testimonio
   {
     text: '"Es una gran persona y un estupendo compañero. Siempre se puede contar con él, es bastante trabajador,\
     es creativo e intenta crear buen ambiente en el equipo."',
@@ -266,7 +261,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 11º Testimonio
   {
     text: '"Soy el supervisor de la parte de Corporate de IOT - Telefónica y, por tanto, de Alejandro.\
     He de decir, que salvo algún pequeño despiste que ha tenido, en general, es un trabajador que cumple con todas las ofertas que le llegan,\
@@ -292,7 +286,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 12º Testimonio
   {
     text: '"Conocí a Alejandro porque le di formaciones de la Meet IP. La verdad, es una persona muy perseverante e inteligente,\
     pone los cinco sentidos para enterarse bien y, también, le pone lógica e ingenio al problema que le surge."',
@@ -317,7 +310,6 @@ const quotes = [
       width: 180
     }
   },
-  //-- 13º Testimonio
   {
     text: '"Un gran compañero, en quien se puede confiar y con quien se puede trabajar a gusto.\
     Sabe cuál es su función y si tiene que preguntar a los que llevamos más años que él en la empresa, pregunta sin tapujos."',
