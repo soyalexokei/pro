@@ -31,32 +31,14 @@ const experiencia_proE8 = {
     {
       type: "text",
       content:`
-        <p><b>Funciones generales:</b></p>
-        <p> - Integración en el equipo de modernización de sistemas Mainframe</p>
-        <p> - Diseñar y desarrollar componentes dentro del nuevo ecosistema distribuido</p>
-        <p> - Soporte técnico a nivel scripting, automatización y procesos asociados a la transición tecnológica</p>
-        <p> - Colaborar con arquitectos hardware y software para definir la estructura del nuevo entorno</p>
-        <p> - Interactuar con un equipo multidisciplinar distribuido en varios proyectos de desarrollo</p>
-      `
-    },
-    {
-      type: "text",
-      content:`
-        <p><b>Funciones técnicas:</b></p>
-        <p> - Desarrollo y depuración de scripts de Python, BAT y SH</p>
-        <p> - Manejo de Git</p>
-        <p> - Manejo de GitLab y GitHub</p>
-        <p> - Manejo de Jenkins</p>
-        <p> - Manejo de creación de entornos y runners para la ejecución de workflows y/o GitHub Actions</p>
-        <p> - Desarrollo y depuración de workflows de GitHub Actions</p>
-        <p> - Configuración de máquinas virtuales AWS por medio de Linux</p>
-        <p> - Uso de Putty</p>
-        <p> - Uso de archivos COBOL, JCL y DDL</p>
-        <p> - Uso de DB2</p>
-        <p> - Uso de la herramienta de MicroFocus Enterprise Developer (MFED), a través de Remote Desktop</p>
-        <p> - Creación de documentación para explicar todos los desarrollos y depuraciones creadas</p>
-        <p> - Manejo de las Wikis de GitHub</p>
-        <p> - Uso del software de GPAM para administrar máquinas virtuales de Linux</p>
+        <p><b>Funciones:</b></p>
+        <p> - Desarrollé componentes para la modernización de sistemas Mainframe y su integración en un nuevo ecosistema distribuido</p>
+        <p> - Diseñé y mantuve workflows de GitHub Actions y Jenkins, así como pipelines CI/CD con GitLab, configurando entornos y runners</p>
+        <p> - Automaticé procesos de transición tecnológica mediante scripts en Python, Shell y Batch, y desarrollé scripts en C</p>
+        <p> - Administré máquinas virtuales Linux en AWS EC2, gestionando accesos, conectividad SSH y entornos mediante GPAM</p>
+        <p> - Trabajé con z/OS, COBOL, JCL, DB2 y CICS, utilizando Micro Focus Enterprise Developer</p>
+        <p> - Utilicé ELK Stack, especialmente Kibana, para la visualización y consulta de información operativa</p>
+        <p> - Colaboré con equipos multidisciplinares en scripting, resolución de incidencias y documentación técnica</p>
       `
     },
     {
@@ -85,7 +67,7 @@ const experiencia_proE8 = {
     },
     { type: "image", src: "https://i.postimg.cc/5yqmqzxf/IMG-20260803-171106-708.webp"},
     { type: "image", src: "https://i.postimg.cc/wMckcN66/IMG-20260511-154753.jpg"},
-    { type: "video", src: "https://streamable.com/e/60gr5n"},
+    { type: "video", src: "https://cdn.storagetobox.com/e05bd804-6922-4195-ad55-a7fb07387a2a?expires=1795741200&sig=58a16f953cbe3f36155ce4ab9fdd6b4bf34732f0125557840fdf0a94cb168b55"},
     { type: "image", src: "https://i.postimg.cc/50RtySjF/IMG-20260918-151158-559.webp"},
     { type: "image", src: "https://i.postimg.cc/4dMrz4HT/Halloween-FY27-Background-0.png"},
     { type: "image", src: "https://i.postimg.cc/HnyF3Gbs/Halloween-FY27-Background-1.png"},
@@ -207,16 +189,29 @@ function renderMediaE8() {
 
     ocultarLoaderE8();
 
-    const iframe = document.createElement("iframe");
-    iframe.src = media.src;
-    iframe.width = "100%";
-    iframe.height = "100%";
-    iframe.loading = "lazy";
-    iframe.allow = "autoplay; encrypted-media";
-    iframe.allowFullscreen = true;
+    const video = document.createElement("video");
+
+    video.controls = false;
+    video.playsInline = true;
+    video.preload = "metadata";
+    video.autoplay = true;
+    video.muted = false;
+    video.loop = true;
+
+    video.style.width = "100%";
+    video.style.height = "100%";
+    video.style.objectFit = "contain";
+    video.style.display = "block";
+    video.style.backgroundColor = "#000";
+
+    video.src = media.src;
+
+    video.onerror = () => {
+      viewerE8.innerHTML = "<p>Error al cargar el vídeo. Comprueba la URL del archivo MP4</p>";
+    };
 
     viewerE8.style.display = "block";
-    viewerE8.appendChild(iframe);
+    viewerE8.appendChild(video);
   }
 
   /******** TEXTO ********/

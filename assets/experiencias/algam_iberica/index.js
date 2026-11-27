@@ -62,8 +62,8 @@ const experiencia_proE6 = {
     },
     {type: "image", src: "https://i.postimg.cc/dtHkCkk8/1.png"},
     {type: "image", src: "https://i.postimg.cc/PrrvNzxX/2.png"},
-    {type: "video", src: "https://streamable.com/e/9zty5h"},
-    {type: "video", src: "https://streamable.com/e/1y0fpi"},
+    {type: "video", src: "https://cdn.storagetobox.com/7ddd13ed-7ef8-41b6-b997-12b534f7f872?expires=1795741200&sig=c08618523899ef6a0609748a71ce404cd820059c19ac49694b0b9d5713b50715"},
+    {type: "video", src: "https://cdn.storagetobox.com/54228bb3-7685-4477-822d-7ee073fa18a9?expires=1795741200&sig=ba1c1b77e266607627b953d262cb101874f3f9aed929718f0e8a219a7180ccb1"},
     {type: "image", src: "https://i.postimg.cc/9QsDx6B0/5.png"},
     {type: "video", src: "https://streamable.com/e/fk8cpg"},
     {type: "video", src: "https://streamable.com/e/y1ndly"},
@@ -175,16 +175,29 @@ function renderMediaE6() {
 
     ocultarLoaderE6();
 
-    const iframe = document.createElement("iframe");
-    iframe.src = media.src;
-    iframe.width = "100%";
-    iframe.height = "100%";
-    iframe.loading = "lazy";
-    iframe.allow = "autoplay; encrypted-media";
-    iframe.allowFullscreen = true;
+    const video = document.createElement("video");
+
+    video.controls = false;
+    video.playsInline = true;
+    video.preload = "metadata";
+    video.autoplay = true;
+    video.muted = false;
+    video.loop = true;
+
+    video.style.width = "100%";
+    video.style.height = "100%";
+    video.style.objectFit = "contain";
+    video.style.display = "block";
+    video.style.backgroundColor = "#000";
+
+    video.src = media.src;
+
+    video.onerror = () => {
+      viewerE6.innerHTML = "<p>Error al cargar el vídeo. Comprueba la URL del archivo MP4</p>";
+    };
 
     viewerE6.style.display = "block";
-    viewerE6.appendChild(iframe);
+    viewerE6.appendChild(video);
   }
 
   /******** TEXTO ********/
