@@ -452,6 +452,10 @@ footer {
   background-image: url("../certificaciones/MonitorOTL/logo.png");
 }
 
+#certification-vtc {
+  background-image: url("../certificaciones/VTC_Certificado/logo.png");
+}
+
 .skills-grid {
   display: flex;
   flex-wrap: wrap;

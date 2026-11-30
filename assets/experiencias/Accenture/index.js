@@ -67,7 +67,7 @@ const experiencia_proE8 = {
     },
     { type: "image", src: "https://i.postimg.cc/5yqmqzxf/IMG-20260803-171106-708.webp"},
     { type: "image", src: "https://i.postimg.cc/wMckcN66/IMG-20260511-154753.jpg"},
-    { type: "video", src: "https://cdn.storagetobox.com/e05bd804-6922-4195-ad55-a7fb07387a2a?expires=1795741200&sig=58a16f953cbe3f36155ce4ab9fdd6b4bf34732f0125557840fdf0a94cb168b55"},
+    { type: "video", src: "https://jumpshare.com/embed/8T4ILZTsAMAmtuqN32Xg"},
     { type: "image", src: "https://i.postimg.cc/50RtySjF/IMG-20260918-151158-559.webp"},
     { type: "image", src: "https://i.postimg.cc/4dMrz4HT/Halloween-FY27-Background-0.png"},
     { type: "image", src: "https://i.postimg.cc/HnyF3Gbs/Halloween-FY27-Background-1.png"},
@@ -189,29 +189,16 @@ function renderMediaE8() {
 
     ocultarLoaderE8();
 
-    const video = document.createElement("video");
-
-    video.controls = false;
-    video.playsInline = true;
-    video.preload = "metadata";
-    video.autoplay = true;
-    video.muted = false;
-    video.loop = true;
-
-    video.style.width = "100%";
-    video.style.height = "100%";
-    video.style.objectFit = "contain";
-    video.style.display = "block";
-    video.style.backgroundColor = "#000";
-
-    video.src = media.src;
-
-    video.onerror = () => {
-      viewerE8.innerHTML = "<p>Error al cargar el vídeo. Comprueba la URL del archivo MP4</p>";
-    };
+    const iframe = document.createElement("iframe");
+    iframe.src = media.src;
+    iframe.width = "100%";
+    iframe.height = "100%";
+    iframe.loading = "lazy";
+    iframe.allow = "autoplay; encrypted-media";
+    iframe.allowFullscreen = true;
 
     viewerE8.style.display = "block";
-    viewerE8.appendChild(video);
+    viewerE8.appendChild(iframe);
   }
 
   /******** TEXTO ********/
