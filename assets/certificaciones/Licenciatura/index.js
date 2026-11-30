@@ -78,7 +78,7 @@ const certificadoC5 = {
       type: "text",
       content:`
         <h3>Mi Vida Universitaria</h3>
-        <iframe width="100%" height="100%" src="https://streamable.com/e/snd0v3"></iframe>
+        <iframe width="100%" height="100%" src="https://jumpshare.com/embed/bBCOI8mCTIOR5hNMGVvp"></iframe>
       `
     },
     {
@@ -92,12 +92,12 @@ const certificadoC5 = {
     {type: "image", src: "https://i.postimg.cc/qq3DSKCZ/03.jpg"},  
     {type: "image", src: "https://i.postimg.cc/9XRkr6Nt/04.jpg"},  
     {type: "image", src: "https://i.postimg.cc/pT71sCyF/05.jpg"},
-    {type: "video", src: "https://streamable.com/e/4eybtc"},
+    {type: "video", src: "https://jumpshare.com/embed/rz0ry5CoaW6ZVmaJIXUB"},
     {type: "image", src: "https://i.postimg.cc/nhZSSCV0/07.jpg"},  
     {type: "image", src: "https://i.postimg.cc/SKS5RjwJ/08.jpg"},
-    {type: "video", src: "https://streamable.com/e/vna4cl"},
+    {type: "video", src: ""},
     {type: "image", src: "https://i.postimg.cc/HLkZHRyM/10.jpg"},
-    {type: "video", src: "https://streamable.com/e/mpmsrf"},
+    {type: "video", src: ""},
     {type: "image", src: "https://i.postimg.cc/ZK6DLrmW/12.jpg"},
     {type: "image", src: "https://i.postimg.cc/XNRzFsRM/13.jpg"},  
     {type: "image", src: "https://i.postimg.cc/nzMPKgVx/14.jpg"},

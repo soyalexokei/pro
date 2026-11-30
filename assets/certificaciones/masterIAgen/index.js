@@ -194,7 +194,7 @@ const certificadoC1 = {
         <p>Presentación generada con IA sobre el Poder de la IA en la Gestión de Proyectos y la Mejora de la Productividad:</p>
         <iframe src="El Poder de la IA en la Gestión de Proyectos y la Mejora de la Productividad.pdf" width="600" height="400" frameborder="0"></iframe>
         <p>Ver vídeo generado con IA sobre el Poder de la IA en la Gestión de Proyectos y la Mejora de la Productividad:</p>
-        <iframe src="https://streamable.com/e/s5bqdx" width="600" height="400" frameborder="0"></iframe>
+        <iframe src="https://jumpshare.com/embed/MbVx6mSUJisAQjmyaXMD" width="600" height="400" frameborder="0"></iframe>
       `
     },
     {
