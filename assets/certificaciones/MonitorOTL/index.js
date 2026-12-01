@@ -34,9 +34,9 @@ const certificadoC9 = {
       type: "text",
       content:`
         <h3>Vídeo del Curso</h3>
-        <iframe width="100%" height="100%" src="https://jumpshare.com/embed/AYo4HSDQepH9jttjnGb3"></iframe>
+        <iframe width="100%" height="100%" src="https://yourimageshare.com/ib/C0GZV2zIBn"></iframe>
       `
-    },
+    }
   ]
 };
 
