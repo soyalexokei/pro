@@ -56,7 +56,7 @@ const voluntariadoV3 = {
     },
     {type: "image", src: "https://i.postimg.cc/ZYGkSPbq/1.jpg"},
     {type: "image", src: "https://i.postimg.cc/T3xZyRWM/2.jpg"},
-    {type: "video", src: "https://jumpshare.com/embed/B4grXOYZB2VcSqjPGjrq"},
+    {type: "video", src: "https://yourimageshare.com/ib/Gqmb1lQgVu"},
     {type: "image", src: "https://i.postimg.cc/28hs8qy7/4.jpg"},
     {type: "image", src: "https://i.postimg.cc/3xZzmPgy/5.jpg"},
     {type: "image", src: "https://i.postimg.cc/Xv7m8Q8s/6.jpg"},

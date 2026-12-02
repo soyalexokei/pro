@@ -67,7 +67,7 @@ const experiencia_proE8 = {
     },
     { type: "image", src: "https://i.postimg.cc/5yqmqzxf/IMG-20260803-171106-708.webp"},
     { type: "image", src: "https://i.postimg.cc/wMckcN66/IMG-20260511-154753.jpg"},
-    { type: "video", src: "https://jumpshare.com/embed/8T4ILZTsAMAmtuqN32Xg"},
+    { type: "video", src: "https://yourimageshare.com/ib/LsadPjEt5E"},
     { type: "image", src: "https://i.postimg.cc/50RtySjF/IMG-20260918-151158-559.webp"},
     { type: "image", src: "https://i.postimg.cc/4dMrz4HT/Halloween-FY27-Background-0.png"},
     { type: "image", src: "https://i.postimg.cc/HnyF3Gbs/Halloween-FY27-Background-1.png"},

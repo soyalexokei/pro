@@ -78,7 +78,7 @@ const certificadoC5 = {
       type: "text",
       content:`
         <h3>Mi Vida Universitaria</h3>
-        <iframe width="100%" height="100%" src="https://jumpshare.com/embed/bBCOI8mCTIOR5hNMGVvp"></iframe>
+        <iframe width="100%" height="100%" src="https://yourimageshare.com/ib/WeFs5ZQAi3"></iframe>
       `
     },
     {
@@ -92,7 +92,7 @@ const certificadoC5 = {
     {type: "image", src: "https://i.postimg.cc/qq3DSKCZ/03.jpg"},  
     {type: "image", src: "https://i.postimg.cc/9XRkr6Nt/04.jpg"},  
     {type: "image", src: "https://i.postimg.cc/pT71sCyF/05.jpg"},
-    {type: "video", src: "https://jumpshare.com/embed/rz0ry5CoaW6ZVmaJIXUB"},
+    {type: "video", src: "https://yourimageshare.com/ib/pmFBue3naC"},
     {type: "image", src: "https://i.postimg.cc/nhZSSCV0/07.jpg"},  
     {type: "image", src: "https://i.postimg.cc/SKS5RjwJ/08.jpg"},
     {type: "video", src: "https://streamable.com/e/vna4cl"},

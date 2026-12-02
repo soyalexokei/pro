@@ -50,7 +50,7 @@ const experiencia_proE4 = {
     {type: "image", src: "https://i.postimg.cc/3x0M3jpy/1.jpg"},
     {type: "image", src: "https://i.postimg.cc/ncPb8Ssb/3.jpg"},
     {type: "image", src: "https://i.postimg.cc/cHC1Mg2f/2.jpg"},
-    {type: "video", src: "https://jumpshare.com/embed/MJvGkwgK7dxi8GwxCih5"},
+    {type: "video", src: "https://yourimageshare.com/ib/k1KiyDh8xf"},
     {
       type: "text",
       content:`
