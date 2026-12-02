@@ -25,7 +25,8 @@ const certificadoC14 = {
         <p><b>Modo del curso:</b> Remoto</p>
         <p><b>Modo del examen oficial:</b> Presencial</p>
         <p><b>Ver título de formación:</b> <i class="fa fa-globe"></i><a href="certificado_formacion.pdf" target="_blank">Ver online</a><i class="fa fa-globe"></i></p>
-        <p><b>Ver certificado oficial:</b> <i class="fa fa-globe"></i><a href="#" target="_blank">Ver online</a><i class="fa fa-globe"></i></p>
+        <p><b>Ver certificado de Apto:</b> <i class="fa fa-globe"></i><a href="certificado_apto.pdf" target="_blank">Ver online</a><i class="fa fa-globe"></i></p>
+        <p><b>Ver permiso oficial VTC:</b> </p>
       `
     },
     {
