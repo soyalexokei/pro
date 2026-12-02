@@ -24,9 +24,10 @@ const certificadoC14 = {
         <p><b>Certificado oficial expedido por:</b> <a href="https://www.comunidad.madrid/" target="_blank">Comunidad de Madrid</a></p>
         <p><b>Modo del curso:</b> Remoto</p>
         <p><b>Modo del examen oficial:</b> Presencial</p>
-        <p><b>Ver título de formación:</b> <i class="fa fa-globe"></i><a href="certificado_formacion.pdf" target="_blank">Ver online</a><i class="fa fa-globe"></i></p>
-        <p><b>Ver certificado de Apto:</b> <i class="fa fa-globe"></i><a href="certificado_apto.pdf" target="_blank">Ver online</a><i class="fa fa-globe"></i></p>
-        <p><b>Ver permiso oficial VTC:</b> </p>
+        <p><b>Título de la formación:</b> <i class="fa fa-globe"></i><a href="certificado_formacion.pdf" target="_blank">Ver online</a><i class="fa fa-globe"></i></p>
+        <p><b>Certificado de Apto:</b> <i class="fa fa-globe"></i><a href="certificado_apto.pdf" target="_blank">Ver online</a><i class="fa fa-globe"></i></p>
+        <p><b>Expedición del permiso oficial VTC:</b> <i class="fa fa-globe"></i><a href="expedicion.pdf" target="_blank">Ver online</a><i class="fa fa-globe"></i></p>
+        <p><b>Permiso oficial VTC:</b> <i class="fa fa-globe"></i><a href="permiso.pdf" target="_blank">Ver online</a><i class="fa fa-globe"></i></p>
       `
     },
     {
