@@ -10,6 +10,35 @@ const quoteImage = document.querySelector("[data-quote-image]");
 
 const quotes = [
   {
+    text: '"Tuve el placer de seleccionar a Alejandro para su participación en el Talent Campus de marzo-mayo 2025. Él destacó por su actitud, motivación, capacidad de aprendizaje y un sólido interés por la tecnología.\
+    Además, demostró una excelente disposición para adquirir nuevos conocimientos, afrontar retos técnicos y evolucionar profesionalmente, poniendo de manifiesto tanto su potencial como su compromiso con los objetivos establecidos.\
+    Su desempeño y evolución me llevaron a confiar en sus capacidades y a apostar por su incorporación profesional a través de PSS para trabajar en proyectos de Accenture, donde tuvo la oportunidad de aplicar y ampliar sus conocimientos en un entorno tecnológico exigente e internacional.\
+    Durante esta etapa, Alejandro ha desarrollado su experiencia en proyectos de modernización y migración de sistemas Mainframe, trabajando con tecnologías como COBOL, JCL, CICS y DB2, además de participar en iniciativas relacionadas con DevOps, automatización, integración continua y herramientas de monitorización.\
+    Más allá de sus competencias técnicas, destacaría especialmente su capacidad analítica, su actitud proactiva, su responsabilidad y su facilidad para integrarse en equipos de trabajo. Es una persona comprometida, resolutiva y con una clara orientación a la mejora continua. Afronta los retos con interés y perseverancia, mostrando siempre una excelente disposición para colaborar, aprender y aportar valor.\
+    Considero que Alejandro reúne cualidades profesionales y personales que le permitirán seguir creciendo y desarrollándose con éxito en su carrera. Es un profesional joven con una sólida base tecnológica, una gran capacidad de evolución y, sobre todo, una actitud que marca la diferencia.\
+    Por todo ello, recomiendo a Alejandro con plena confianza para cualquier oportunidad profesional en la que pueda aportar sus conocimientos, compromiso y potencial. Estoy convencida de que será una incorporación valiosa para cualquier equipo u organización."',
+    author: {
+      text: "Lola Salcedo Gutiérrez",
+      href: "https://www.linkedin.com/in/lolasalcedo?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      target: "_blank"
+    },
+    company: {
+      text: "Directora de Estrategia e Innovación en PSS TI",
+      href: "https://www.pss-ti.com/",
+      target: "_blank"
+    },
+    email: {
+      text: "Contacto",
+      href: "mailto:lola.salcedo@pss-ti.com",
+      target: "_blank"
+    },
+    image: {
+      src: "assets/testimonios/person11.png",
+      alt: "Lola Salcedo Gutiérrez",
+      width: 180
+    }
+  },
+  {
     text: '"Alejandro es un ingeniero técnico de sistemas IT que ha demostrado ser una persona comprometida, responsable y con una gran capacidad para \
     trabajar tanto de forma independiente como en equipo. Sus principales responsabilidades eran desarrollar y gestionar arquitecturas Mainframe y entornos z/OS, \
     manejar JCLs, COBOLs, Copybooks y la tecnología de Git, GitHub Actions, GitLab CI/CD, DB2, CICS y MicroFocus. Además de z/OSMF y Zowe junto a REXX. Su paso por \
